@@ -66,12 +66,9 @@ I am a BCA student and aspiring full-stack developer passionate about building m
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mdsaqueef-dotcom&show_icons=true&theme=github_dark&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdsaqueef-dotcom&layout=compact&theme=github_dark&hide_border=true" width="40%"/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=mdsaqueef-dotcom&theme=github-dark-blue&hide_border=true)](https://github.com/mdsaqueef-dotcom)
 
 </div>
-
 ---
 
 <div align="center">

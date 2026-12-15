@@ -1,133 +1,121 @@
 
-<!-- SYSTEM HEADER -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D09,50:0D2114,100:080D09&height=180&section=header&text=MOHAMMED%20SAQUEEF&fontSize=38&fontColor=39FF78&animation=fadeIn&desc=SYSTEM%20ONLINE&descSize=15&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:7C3AED,100:00D4FF&height=220&section=header&text=MOHAMMED%20SAQUEEF&fontSize=36&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20THE%20FUTURE&descSize=16&descAlignY=72" width="100%"/>
 
-<a href="https://github.com/mdsaqueef-dotcom">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=39FF78&center=true&vCenter=true&width=500&lines=Initializing+Developer+Profile...;Aspiring+Full-Stack+Developer;AI+%26+Automation+Enthusiast;Build.+Learn.+Innovate." alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Initializing+Developer+Profile...;Aspiring+Full-Stack+Developer;AI+%26+Automation+Enthusiast;Building+The+Future..." alt="Typing Animation"/>
 
 <br/>
 
-![System](https://img.shields.io/badge/SYSTEM-ONLINE-39FF78?style=for-the-badge&labelColor=080D09)
-![Mode](https://img.shields.io/badge/MODE-DEVELOPER-39FF78?style=for-the-badge&labelColor=080D09)
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&labelColor=080B18)
+![Mode](https://img.shields.io/badge/MODE-DEVELOPER-A855F7?style=for-the-badge&labelColor=080B18)
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-39FF78?style=for-the-badge&logo=linkedin&logoColor=39FF78&labelColor=080D09)](https://www.linkedin.com/in/mohammed-saqueef-471b5b396/)
-[![GitHub](https://img.shields.io/badge/GitHub-PROFILE-39FF78?style=for-the-badge&logo=github&logoColor=39FF78&labelColor=080D09)](https://github.com/mdsaqueef-dotcom)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-A855F7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080B18)](https://www.linkedin.com/in/mohammed-saqueef-471b5b396/)
+[![GitHub](https://img.shields.io/badge/GitHub-PROFILE-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B18)](https://github.com/mdsaqueef-dotcom)
 
 </div>
 
 ---
 
-## `root@saqueef:~$ whoami`
+## 01 // DEVELOPER IDENTITY
 
-```yaml
-Name       : Mohammed Saqueef
-Role       : Aspiring Full-Stack Developer
-Education  : Bachelor of Computer Applications
-Focus      : Web Development, AI & Automation
-Status     : Learning and Building
-Mission    : Turning Ideas Into Digital Experiences
+```javascript
+const developer = {
+    name: "Mohammed Saqueef",
+    role: "Aspiring Full-Stack Developer",
+    education: "BCA",
+    interests: [
+        "Web Development",
+        "Artificial Intelligence",
+        "Workflow Automation"
+    ],
+    status: "Learning & Building",
+    mission: "Turning Ideas Into Digital Experiences"
+};
 ```
 
-I am a BCA student passionate about building modern
-web applications, AI-powered solutions and intelligent
-automation.
-
-- Building responsive and user-friendly applications.
-- Exploring AI integration and workflow automation.
-- Learning full-stack development and system architecture.
-- Focused on practical projects and continuous learning.
+I am a BCA student passionate about building modern web applications, AI-powered solutions and intelligent automation.
 
 ---
 
-## `root@saqueef:~$ ls tech_stack/`
+## 02 // TECHNOLOGY ARSENAL
 
-### > Frontend Development
+<div align="center">
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark)
+### FRONTEND SYSTEMS
 
-### > Backend & Database
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark"/>
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,supabase,postgres&theme=dark)
+### BACKEND & DATABASE
 
-### > Development & Deployment
+<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres&theme=dark"/>
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark)
+### DEVELOPMENT INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark"/>
+
+</div>
 
 ---
 
-## `root@saqueef:~$ ls projects/`
+## 03 // PROJECT DATABASE
+
+| ID | Project | Description |
+|---|---|---|
+| 01 | 3D Developer Portfolio | Interactive developer portfolio |
+| 02 | Urban Cut Salon | Appointment booking and management |
+| 03 | AutoCare Garage | Car service booking platform |
+| 04 | Cozy Cafe | Digital food ordering system |
+| 05 | SkillBridge Academy | Modern educational website |
+
+---
+
+## 04 // ACTIVE LEARNING MODULES
 
 ```text
-projects/
-├── 3D-Developer-Portfolio
-├── Urban-Cut-Salon
-├── AutoCare-Garage
-├── Cozy-Cafe
-└── SkillBridge-Academy
-```
-
-| Project | Description |
-|---|---|
-| 3D Developer Portfolio | Interactive developer portfolio |
-| Urban Cut Salon | Appointment booking and management system |
-| AutoCare Garage | Car service booking platform |
-| Cozy Cafe | Digital food ordering and management system |
-| SkillBridge Academy | Modern educational website |
-
----
-
-## `root@saqueef:~$ cat learning.log`
-
-```text
-[ ACTIVE ] Full-Stack Web Development
+[ ACTIVE ] Full-Stack Development
+[ ACTIVE ] Artificial Intelligence
 [ ACTIVE ] REST APIs & Webhooks
-[ ACTIVE ] AI Integration
 [ ACTIVE ] Workflow Automation
 [ ACTIVE ] Database & Application Security
+[ ACTIVE ] System Architecture
 ```
 
 ---
 
-## `root@saqueef:~$ git activity`
+## 05 // DEVELOPMENT ACTIVITY
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=mdsaqueef-dotcom&theme=dark&background=080D09&border=245B32&stroke=39FF78&ring=39FF78&fire=39FF78&currStreakNum=39FF78&sideNums=39FF78&currStreakLabel=39FF78&sideLabels=8DDBA2&dates=82978A" width="95%" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mdsaqueef-dotcom&bg_color=080d09&color=39ff78&line=39ff78&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://streak-stats.demolab.com?user=mdsaqueef-dotcom&theme=dark&background=080B18&border=7C3AED&stroke=00E5FF&ring=A855F7&fire=00E5FF&currStreakNum=FFFFFF&sideNums=C084FC&currStreakLabel=00E5FF&sideLabels=C084FC&dates=94A3B8" width="95%" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## `root@saqueef:~$ system_status`
+## 06 // SYSTEM STATUS
 
 ```text
-[ OK ] Developer profile initialized
-[ OK ] Technology stack loaded
-[ OK ] Project directory loaded
-[ OK ] Learning process active
+[ OK ] Developer identity initialized
+[ OK ] Technology arsenal loaded
+[ OK ] Project database connected
+[ OK ] Learning modules active
 
-> Mission: Build. Learn. Innovate.
-> Status : Always evolving...
+> Objective: Build. Learn. Innovate.
+> System status: ONLINE
 ```
 
 ---
 
 <div align="center">
 
-### `root@saqueef:~$ echo "Thanks for visiting!"`
+### THE FUTURE IS BUILT, NOT PREDICTED.
 
-**Every project is a step towards becoming a better developer.**
+Every project is a step towards becoming a better developer.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D09,100:14532D&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:7C3AED,100:00D4FF&height=120&section=footer" width="100%"/>
 
 </div>
+
